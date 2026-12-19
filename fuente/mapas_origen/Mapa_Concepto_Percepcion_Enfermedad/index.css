@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --paper:#FFF6E9;
+  --ink:#17252A;
+  --ink-soft:#5A6B6B;
+  --teal:#0E766E;
+  --teal-soft:#D8EFE9;
+  --coral:#E85535;
+  --coral-soft:#FFE3D8;
+  --amber:#F2A81D;
+  --amber-soft:#FFF0C8;
+  --line:#17252A;
+  --card:#FFFFFF;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:ui-rounded,"Avenir Next","Segoe UI",system-ui,sans-serif}
+.serif{font-family:Georgia,"Times New Roman",serif}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,monospace}
+button{font:inherit}
+.node{transition:transform .16s ease, box-shadow .16s ease, background .16s ease}
+.node:hover{transform:translateY(-2px)}
+.node:active{transform:scale(.98)}
+.node.active{box-shadow:0 0 0 3px var(--ink); transform:translateY(-2px)}
+.connector{height:28px;width:2px;background:var(--line);margin:0 auto;position:relative}
+.connector:after{content:"";position:absolute;left:50%;bottom:0;width:9px;height:9px;border-right:2px solid var(--line);border-bottom:2px solid var(--line);transform:translate(-50%,2px) rotate(45deg);background:var(--paper)}

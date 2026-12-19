@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Nunito:wght@600;700;800;900&display=swap');
+
+:root{
+  --paper:#FFF6E9;
+  --ink:#1E2A26;
+  --surface:#FFFFFF;
+  --amber:#FFB020;
+  --teal:#0E9A86;
+  --violet:#7C5CD6;
+  --red:#E85D3F;
+  --muted:#6B7A74;
+}
+*{ box-sizing:border-box; }
+body{ margin:0; background:var(--paper); color:var(--ink); font-family:"Nunito", system-ui, sans-serif; }
+.font-display{ font-family:"Fraunces", Georgia, serif; }
+.map-grid{
+  display:grid;
+  gap:14px;
+  grid-template-columns:1fr;
+  grid-template-areas:"centro" "definicion" "funcion" "habilidades" "examen";
+}
+@media (min-width: 980px){
+  .map-grid{
+    grid-template-columns: 1fr 300px 1fr;
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+      "definicion definicion definicion"
+      "funcion centro habilidades"
+      "examen examen examen";
+    gap:18px;
+    align-items:stretch;
+  }
+  .map-grid .centro{ align-self:center; }
+}
+.chip{ overflow-wrap:anywhere; }

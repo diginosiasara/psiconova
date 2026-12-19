@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root{
+  --paper:#F5F0E4;
+  --paper-2:#FFFCF3;
+  --ink:#172524;
+  --ink-soft:#5B6563;
+  --line:#172524;
+  --teal:#0E6A5E;
+  --teal-soft:#DCEBE6;
+  --orange:#E76B36;
+  --orange-soft:#FBE3D3;
+  --yellow:#F2C94C;
+  --yellow-soft:#FFF1BE;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:'Archivo',system-ui,sans-serif}
+h1,h2,.serif{font-family:'Fraunces',Georgia,serif}
+button{font:inherit}
+.node-shadow{box-shadow:4px 5px 0 var(--ink)}
+.node-shadow-sm{box-shadow:2px 3px 0 var(--ink)}
+.link-pill{font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.paper-dots{background-image:radial-gradient(rgba(23,37,36,.16) 1px, transparent 1px);background-size:18px 18px}

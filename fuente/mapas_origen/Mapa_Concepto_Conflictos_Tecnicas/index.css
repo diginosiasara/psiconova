@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Archivo:wght@500;600;700;800&display=swap');
+
+:root{
+  --paper:#F6F1E6;
+  --surface:#FFFDF7;
+  --ink:#17201D;
+  --muted:#6B706B;
+  --teal:#0E6B5E;
+  --teal-soft:#D8EAE3;
+  --amber:#E7A11B;
+  --amber-soft:#FFF0C9;
+  --rose:#C64B38;
+  --rose-soft:#FBE0D8;
+  --blue:#2B5E9B;
+  --blue-soft:#DCE8F7;
+  --line:#17201D;
+}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Archivo",system-ui,sans-serif}
+.font-display{font-family:"Fraunces",Georgia,serif}
+.node{border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);background:var(--surface)}
+.link-label{font-size:11px;line-height:1.1;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--paper);padding:3px 7px;border:1.5px solid var(--ink);border-radius:999px;white-space:nowrap}
+.connector{width:2px;background:var(--ink);position:relative}
+.connector:after{content:"";position:absolute;left:50%;bottom:-1px;width:9px;height:9px;background:var(--ink);transform:translate(-50%,50%) rotate(45deg)}
+.mini-scroll{scrollbar-width:thin}
+@media(max-width:640px){.node{box-shadow:3px 3px 0 var(--ink)}}

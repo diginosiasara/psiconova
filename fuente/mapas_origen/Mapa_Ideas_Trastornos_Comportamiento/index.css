@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&family=DM+Sans:wght@400;500;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --paper:#fff7e8;
+  --ink:#191817;
+  --surface:#fffdf7;
+  --line:#191817;
+  --orange:#ff8a3d;
+  --blue:#3f8cff;
+  --violet:#9b6cff;
+  --rose:#ff5d7d;
+  --green:#25a87c;
+  --yellow:#ffd44d;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif}
+.font-display{font-family:'Fraunces',Georgia,serif}
+.map-grid{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:12px;
+  position:relative;
+}
+@media(max-width:1050px){.map-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.map-grid{grid-template-columns:1fr}}
+.chip{overflow-wrap:anywhere}

@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --paper:#FFF7EA;
+  --ink:#1C1917;
+  --teal:#0F766E;
+  --teal-soft:#CCFBF1;
+  --pink:#BE185D;
+  --blue:#1D4ED8;
+  --orange:#C2410C;
+  --green:#15803D;
+  --slate:#334155;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-sans-system,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.font-display{font-family:Georgia,"Times New Roman",serif}

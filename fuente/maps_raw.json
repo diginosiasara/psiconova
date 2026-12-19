@@ -1,0 +1,945 @@
+{
+ "Mapa_Concepto_Calidad_Mejora": {
+  "consts": {},
+  "h1": [
+   "Calidad y mejora del servicio"
+  ],
+  "txt": [
+   "focus !== \"todo\" && focus !== side ? \"opacity-40 saturate-50 scale-[0.99]\" : \"opacity-100\";\n  const centerDim = focus === \"todo\" ? \"\" : \"ring-4 ring-[var(--gold)]\";\n\n  return (",
+   "UF4 · RECLAMACIONES Y CALIDAD",
+   "FICHA 25 DE 30",
+   "1 min de lectura · Mapa de conceptos",
+   "Calidad y mejora",
+   "del servicio",
+   "se apoya en un marco y tres pilares",
+   "se logra con mejora continua:",
+   "evaluar, detectar fallos y actuar.",
+   "SE BASA EN",
+   "SE LOGRA CON",
+   "CICLO · MEJORA CONTINUA"
+  ]
+ },
+ "Mapa_Concepto_Conflictos_Tecnicas": {
+  "consts": {
+   "types": "ERR:Users is not defined",
+   "causes": [
+    "Falta de comunicación",
+    "Expectativas no cumplidas",
+    "Errores",
+    "Recursos limitados",
+    "Diferencias culturales o personales"
+   ],
+   "techniques": [
+    {
+     "letter": "N",
+     "name": "Negociación",
+     "text": "Diálogo directo entre las partes, sin tercero.",
+     "who": "Deciden las partes",
+     "level": 1
+    },
+    {
+     "letter": "F",
+     "name": "Facilitación",
+     "text": "Un facilitador neutral guía el diálogo; no decide.",
+     "who": "Guía, no decide",
+     "level": 2
+    },
+    {
+     "letter": "M",
+     "name": "Mediación",
+     "text": "Proceso voluntario: el mediador ayuda a buscar una solución mutuamente beneficiosa; no impone.",
+     "who": "Ayuda, no impone",
+     "level": 3
+    },
+    {
+     "letter": "C",
+     "name": "Conciliación",
+     "text": "El conciliador propone soluciones.",
+     "who": "Propone soluciones",
+     "level": 4
+    },
+    {
+     "letter": "I",
+     "name": "Indagación",
+     "text": "Experto o comité investiga los hechos y propone soluciones basadas en datos.",
+     "who": "Investiga y propone",
+     "level": 4
+    },
+    {
+     "letter": "A",
+     "name": "Arbitraje",
+     "text": "Un árbitro neutral toma una decisión vinculante.",
+     "who": "Decide el tercero",
+     "level": 5
+    }
+   ],
+   "mnemonic": [
+    {
+     "letter": "A",
+     "name": "Arbitraje"
+    },
+    {
+     "letter": "F",
+     "name": "Facilitación"
+    },
+    {
+     "letter": "M",
+     "name": "Mediación"
+    },
+    {
+     "letter": "I",
+     "name": "Indagación"
+    },
+    {
+     "letter": "N",
+     "name": "Negociación"
+    },
+    {
+     "letter": "C",
+     "name": "Conciliación"
+    }
+   ]
+  },
+  "h1": [
+   "Conflictos y técnicas para afrontarlos"
+  ],
+  "txt": [
+   "t.name === selectedType) ?? types[0];\n  const [showSentences, setShowSentences] = useState(false);\n\n  return (",
+   "UF4 · Reclamaciones y calidad · Ficha 22 de 30",
+   "Conflictos y técnicas",
+   "para afrontarlos",
+   "1 min de lectura",
+   "Lee cada flecha como una frase.",
+   "Concepto",
+   "Palabra de enlace",
+   "pulsa un nodo",
+   "para ver su proposición",
+   "se clasifica en",
+   "4 tipos"
+  ]
+ },
+ "Mapa_Concepto_Derechos_Deberes_Paciente": {
+  "consts": {},
+  "h1": [
+   "Derechos y deberes del paciente"
+  ],
+  "txt": [
+   "3 normas",
+   ". El centro es el paciente; cada norma añade una capa.",
+   "CONCEPTO CENTRAL",
+   "DEL PACIENTE",
+   "Qué dice cada norma",
+   "01 · BASE",
+   "Constitución",
+   "ART. 43",
+   "El punto de partida: la salud está protegida como derecho.",
+   "02 · REPARTE",
+   "Ley General de Sanidad",
+   "14/1986"
+  ]
+ },
+ "Mapa_Concepto_Estructura_Hospital": {
+  "consts": {
+   "ORGANS": "ERR:Unexpected token '<'"
+  },
+  "h1": [
+   "Estructura del hospital"
+  ],
+  "txt": [
+   "(ORGANS[0]);\n\n  return (",
+   "Ficha 27 de 30 · 1 min de lectura",
+   "Estructura",
+   "del hospital",
+   "Un centro,",
+   "4 órganos",
+   ". Sigue cada flecha: la palabra sobre la línea dice cómo se relacionan los conceptos.",
+   "Norma",
+   "RD 521/1987",
+   "Arts. 17 · 21",
+   "22 · 23",
+   "Concepto central"
+  ]
+ },
+ "Mapa_Concepto_Orientacion_Asesoramiento": {
+  "consts": {
+   "enfoques": "ERR:Brain is not defined",
+   "fases": "ERR:Eye is not defined"
+  },
+  "h1": [
+   "Orientación y asesoramiento"
+  ],
+  "txt": [
+   "e.id === activeEnfoque)!;\n  const currentFase = fases[activeFase];\n\n  return (",
+   "Ficha 17 de 30 · 1 min de lectura",
+   "4 · Orientación y asesoramiento",
+   "Orientación",
+   "y asesoramiento",
+   "Guiar sin aconsejar. Sin juicios. Sin imponer decisiones.",
+   "ORIENTAR ≠ ACONSEJAR",
+   "Como un guía",
+   "de montaña.",
+   "Acompaña el camino, no decide por el otro. Guía sin emitir juicios de valor ni imponer decisiones.",
+   "✕ Sin juicios",
+   "✕ Sin imponer"
+  ]
+ },
+ "Mapa_Concepto_Percepcion_Enfermedad": {
+  "consts": {
+   "details": {
+    "central": {
+     "id": "central",
+     "title": "Percepción social",
+     "tag": "CONCEPTO CENTRAL",
+     "body": "La enfermedad y la discapacidad no se viven solo en el cuerpo: se interpretan, se nombran y se afrontan dentro de una sociedad."
+    },
+    "determinantes": {
+     "id": "determinantes",
+     "title": "Determinantes sociales · OMS",
+     "tag": "DEFINICIÓN",
+     "body": "Factores sociales que influyen en la salud. No actúan solos: el contexto y la posición de cada persona modifican su exposición, sus recursos y sus resultados."
+    },
+    "estructurales": {
+     "id": "estructurales",
+     "title": "Estructurales · macro",
+     "tag": "NIVEL 1",
+     "body": "El marco grande que condiciona la salud: el contexto político y el contexto socioeconómico de un país o territorio."
+    },
+    "intermedios": {
+     "id": "intermedios",
+     "title": "Intermedios",
+     "tag": "NIVEL 2",
+     "body": "La posición socioeconómica de cada persona. Es la vía por la que el contexto macro se convierte en desigualdad concreta en salud."
+    },
+    "politico": {
+     "id": "politico",
+     "title": "Contexto político",
+     "tag": "ESTRUCTURAL",
+     "body": "Decisiones, políticas y prioridades públicas que organizan los servicios, la protección y las oportunidades."
+    },
+    "socioeconomico": {
+     "id": "socioeconomico",
+     "title": "Contexto socioeconómico",
+     "tag": "ESTRUCTURAL",
+     "body": "El entorno económico y social amplio: riqueza, empleo, vivienda, entorno y acceso a recursos."
+    },
+    "clase": {
+     "id": "clase",
+     "title": "Clase",
+     "tag": "POSICIÓN",
+     "body": "Posición en la estructura social. Condiciona recursos, redes, entornos y exposición a riesgos."
+    },
+    "ingresos": {
+     "id": "ingresos",
+     "title": "Ingresos",
+     "tag": "POSICIÓN",
+     "body": "Capacidad económica para cubrir vivienda, alimentación, cuidados, tratamientos y hábitos saludables."
+    },
+    "educacion": {
+     "id": "educacion",
+     "title": "Educación",
+     "tag": "POSICIÓN",
+     "body": "Conocimientos y herramientas para entender la información de salud, prevenir y decidir."
+    },
+    "genero": {
+     "id": "genero",
+     "title": "Género",
+     "tag": "POSICIÓN",
+     "body": "Roles, expectativas y desigualdades de género que influyen en el acceso, el cuidado y la exposición."
+    },
+    "etnia": {
+     "id": "etnia",
+     "title": "Etnia",
+     "tag": "POSICIÓN",
+     "body": "Pertenencia étnica y cultural. Puede implicar barreras, discriminación o distintas formas de vivir la salud."
+    }
+   },
+   "intermediate": [
+    {
+     "id": "clase",
+     "label": "Clase",
+     "icon": "◆"
+    },
+    {
+     "id": "ingresos",
+     "label": "Ingresos",
+     "icon": "$"
+    },
+    {
+     "id": "educacion",
+     "label": "Educación",
+     "icon": "✎"
+    },
+    {
+     "id": "genero",
+     "label": "Género",
+     "icon": "◐"
+    },
+    {
+     "id": "etnia",
+     "label": "Etnia",
+     "icon": "◍"
+    }
+   ]
+  },
+  "h1": [
+   "Percepción social de la enfermedad y la discapacidad"
+  ],
+  "txt": [
+   "setSelected(id);\n\n  return (",
+   "Ficha 15 de 30 · 1 min",
+   "Mapa de ideas · OMS",
+   "de la enfermedad",
+   "y la discapacidad",
+   "CONCEPTO CENTRAL",
+   "Percepción social",
+   "SE EXPLICA POR",
+   "ESTRUCTURALES",
+   "MACRO · NIVEL 1",
+   "Contexto",
+   "político"
+  ]
+ },
+ "Mapa_Concepto_Puro": {
+  "consts": {
+   "LEFT": [
+    {
+     "letter": "N",
+     "name": "Negación",
+     "what": "Rechazar asumir la situación.",
+     "example": "Pide otra clínica tras un diagnóstico de cáncer.",
+     "color": "#E63946",
+     "tint": "#FDECEC"
+    },
+    {
+     "letter": "I",
+     "name": "Idealización",
+     "what": "Valor sobredimensionado a alguien o algo.",
+     "example": "«Un médico prestigioso no se equivoca».",
+     "color": "#F4842A",
+     "tint": "#FFF0DF"
+    },
+    {
+     "letter": "P",
+     "name": "Proyección",
+     "what": "Atribuir a otros las propias sensaciones o miedos.",
+     "example": "«Mis hijas temen padecer cáncer».",
+     "color": "#0F9A8A",
+     "tint": "#E3F6F2"
+    },
+    {
+     "letter": "I",
+     "name": "Introyección",
+     "what": "Interiorizar como propio algo externo.",
+     "example": "Hijo de fallecido por cáncer de colon que se revisa en exceso.",
+     "color": "#6A4C93",
+     "tint": "#F0EBF8"
+    },
+    {
+     "letter": "E",
+     "name": "Escisión",
+     "what": "Clasificar en bueno / malo, sin matices.",
+     "example": "Niño de 5 años: «la enfermera es mala porque me hace daño».",
+     "color": "#D9A400",
+     "tint": "#FFF7D6"
+    }
+   ],
+   "RIGHT": [
+    {
+     "letter": "D",
+     "name": "Disociación",
+     "what": "Distanciarse de la realidad por un trauma.",
+     "example": "Amnesia disociativa tras un evento traumático.",
+     "color": "#1370B8",
+     "tint": "#E6F1FB"
+    },
+    {
+     "letter": "R",
+     "name": "Represión",
+     "what": "Evitar rememorar un recuerdo doloroso.",
+     "example": "Evita hablar de la pérdida de un ser querido.",
+     "color": "#E83E7A",
+     "tint": "#FDEAF2"
+    },
+    {
+     "letter": "I",
+     "name": "Intelectualización",
+     "what": "Argumentos científicos o técnicos para justificar el evento.",
+     "example": "Médico que justifica un fallecimiento por la gravedad del caso.",
+     "color": "#0B9E6E",
+     "tint": "#E2F5ED"
+    },
+    {
+     "letter": "R",
+     "name": "Regresión",
+     "what": "Volver a defensas ya superadas, de la infancia.",
+     "example": "Quiere que su esposa le dé de comer.",
+     "color": "#E86A7A",
+     "tint": "#FDECEF"
+    },
+    {
+     "letter": "R",
+     "name": "Racionalización",
+     "what": "Argumentos racionales que apartan la emoción.",
+     "example": "«Todos cometemos errores» ante una negligencia.",
+     "color": "#7C3AED",
+     "tint": "#F0EAFD"
+    }
+   ],
+   "ALL": "ERR:LEFT is not defined"
+  },
+  "h1": [
+   "Mecanismos de defensa"
+  ],
+  "txt": [
+   "Ficha 5 de 30 · Psicología · 1 min",
+   "de defensa",
+   "CONCEPTO CENTRAL",
+   "de defensa",
+   "inconscientes",
+   "que reducen el conflicto interno o el impacto de eventos dolorosos.",
+   "Freud",
+   "10 mecanismos",
+   "No se elige · depende de la personalidad",
+   "Lee por colores",
+   "10 ramas",
+   "EN EL ORDEN DE LA TABLA"
+  ]
+ },
+ "Mapa_Concepto_Rechazo_Social": {
+  "consts": {
+   "DETAILS": {
+    "centro": {
+     "kicker": "CONCEPTO CENTRAL",
+     "title": "Rechazo social",
+     "body": "No es un descuido ni un malentendido. Es una exclusión activa: el grupo decide dejar fuera a alguien.",
+     "bullets": [
+      "Consciente y deliberada",
+      "De las relaciones sociales de un grupo",
+      "Por diferencias de pensamiento, creencias, percepciones o rasgos"
+     ],
+     "color": "#E63A2E",
+     "bg": "#FFE9E6"
+    },
+    "definicion": {
+     "kicker": "SE DEFINE COMO",
+     "title": "Exclusión consciente y deliberada",
+     "body": "Una persona queda fuera de las relaciones sociales de un grupo por diferencias de pensamiento, creencias, percepciones o rasgos.",
+     "bullets": [
+      "Clave: es deliberada, no accidental",
+      "No suele deberse a falta de habilidades sociales"
+     ],
+     "color": "#1E1A16",
+     "bg": "#FFFFFF"
+    },
+    "endogenas": {
+     "kicker": "NACE DENTRO DEL GRUPO",
+     "title": "Causas endógenas",
+     "body": "Surgen en la dinámica interna del grupo, en cómo se valora a quien piensa distinto.",
+     "bullets": [
+      "Entre iguales — típico en el entorno escolar",
+      "Minusvaloración de la opinión del individuo",
+      "Enfrentarse a una mayoría dominante"
+     ],
+     "color": "#0E7C6B",
+     "bg": "#E6F5F1"
+    },
+    "exogenas": {
+     "kicker": "VIENE DE FUERA",
+     "title": "Causas exógenas",
+     "body": "Surgen de prejuicios y desigualdades que ya existen fuera del grupo y se trasladan dentro.",
+     "bullets": [
+      "Prejuicios",
+      "Raza, etnia, orientación o identidad sexual",
+      "Oportunidades económicas o escolares",
+      "Sesgos capacitistas — el racismo es un ejemplo"
+     ],
+     "color": "#5B4BD6",
+     "bg": "#ECEAFF"
+    },
+    "consecuencias": {
+     "kicker": "PROVOCA",
+     "title": "Consecuencias",
+     "body": "El daño no se queda en el momento: empieza con malestar y puede cronificarse.",
+     "bullets": [
+      "Autoestima dañada · autoculpabilización",
+      "Corto plazo: soledad, tristeza, inseguridad",
+      "Largo plazo: psicopatología",
+      "Estrés — puede ser crónico"
+     ],
+     "color": "#E8930C",
+     "bg": "#FFF0D6"
+    }
+   },
+   "ORDER": [
+    "definicion",
+    "endogenas",
+    "exogenas",
+    "consecuencias"
+   ]
+  },
+  "h1": [
+   "Rechazo social"
+  ],
+  "txt": [
+   "Toca para ver detalle →",
+   "Ficha 16 de 30",
+   "1 min de lectura",
+   "Rechazo",
+   "social",
+   "Exclusión deliberada de un grupo.",
+   "No es falta de habilidades sociales.",
+   "DENTRO · Endógenas",
+   "FUERA · Exógenas",
+   "EFECTO · Consecuencias",
+   "Para el examen:",
+   "el grupo excluye"
+  ]
+ },
+ "Mapa_Concepto_Reclamacion_Queja_Sugerencia": {
+  "consts": {
+   "concepts": "ERR:FileText is not defined",
+   "dimensions": [
+    {
+     "id": "que",
+     "label": "Qué es",
+     "hint": "Qué comunica"
+    },
+    {
+     "id": "formalidad",
+     "label": "Formalidad",
+     "hint": "¿Exige respuesta?"
+    },
+    {
+     "id": "origen",
+     "label": "Origen",
+     "hint": "De dónde nace"
+    }
+   ]
+  },
+  "h1": [
+   "Reclamación, queja y sugerencia"
+  ],
+  "txt": [
+   "(\"all\");\n  const [dimension, setDimension] = useState",
+   "dimension === \"all\" || dimension === id;\n\n  return (",
+   "UF4 · Reclamaciones y calidad",
+   "Ficha 21 de 30 · 1 min de lectura",
+   "queja y sugerencia",
+   "Mapa de conceptos",
+   "Seguir una rama:",
+   "Las tres",
+   "Resaltar enlace:",
+   "Todo",
+   "Nodo central · Pregunta",
+   "3 enlaces ↓"
+  ]
+ },
+ "Mapa_Concepto_Sanitario_Paciente": {
+  "consts": {
+   "branches": [
+    {
+     "id": "modelos",
+     "link": "se organiza en",
+     "title": "Modelos de relación",
+     "intro": "Tres formas de entender el vínculo entre quien cuida y quien es cuidado.",
+     "leaves": [
+      {
+       "id": "paternalismo",
+       "label": "Paternalismo",
+       "link": "es",
+       "props": [
+        "el profesional «salva»",
+        "relación autoritaria"
+       ],
+       "detail": "El profesional decide y el paciente recibe. La relación es autoritaria: uno salva y el otro obedece."
+      },
+      {
+       "id": "sistemico",
+       "label": "Sistémico",
+       "link": "es",
+       "props": [
+        "conoce al paciente en su familia y cultura"
+       ],
+       "detail": "El paciente no se entiende solo: se le conoce dentro de su familia y de su cultura."
+      },
+      {
+       "id": "centrado",
+       "label": "Centrado en el paciente",
+       "link": "es",
+       "props": [
+        "decisiones consensuadas"
+       ],
+       "detail": "Profesional y paciente acuerdan juntos. La decisión no se impone: se consensúa."
+      }
+     ]
+    },
+    {
+     "id": "caracteristicas",
+     "link": "se caracteriza por",
+     "title": "Características",
+     "intro": "Cuatro rasgos que marcan esta comunicación.",
+     "leaves": [
+      {
+       "id": "asimetria",
+       "label": "Asimetría",
+       "detail": "No están en igualdad de condiciones: uno sabe, el otro necesita ayuda."
+      },
+      {
+       "id": "vulnerabilidad",
+       "label": "Vulnerabilidad",
+       "detail": "El paciente está expuesto: enfermo, preocupado y dependiente del cuidado."
+      },
+      {
+       "id": "emocionalidad",
+       "label": "Emocionalidad",
+       "detail": "Hay emociones en juego: miedo, dolor, esperanza o incertidumbre."
+      },
+      {
+       "id": "mediada",
+       "label": "Mediada por la tarea",
+       "detail": "La relación se construye mientras se hace algo concreto: cuidar, explorar, tratar."
+      }
+     ]
+    },
+    {
+     "id": "espera",
+     "link": "se orienta a",
+     "title": "Lo que espera el paciente",
+     "intro": "Lo que el paciente busca en quien le atiende.",
+     "leaves": [
+      {
+       "id": "profesionalidad",
+       "label": "Profesionalidad",
+       "detail": "Hacer bien el trabajo, con rigor y cuidado."
+      },
+      {
+       "id": "implicacion",
+       "label": "Implicación",
+       "detail": "Que se note que importa: presencia y compromiso."
+      },
+      {
+       "id": "accesibilidad",
+       "label": "Accesibilidad",
+       "detail": "Poder llegar al profesional y ser atendido."
+      },
+      {
+       "id": "respuesta",
+       "label": "Capacidad de respuesta",
+       "detail": "Responder a tiempo, sin dejar al paciente esperando."
+      },
+      {
+       "id": "empatia",
+       "label": "Comprensión / empatía",
+       "detail": "Sentirse comprendido, no solo escuchado."
+      },
+      {
+       "id": "cortesia",
+       "label": "Cortesía",
+       "detail": "Trato amable y respetuoso en cada encuentro."
+      },
+      {
+       "id": "credibilidad",
+       "label": "Credibilidad",
+       "detail": "Poder confiar en lo que se dice y se hace."
+      }
+     ]
+    }
+   ]
+  },
+  "h1": [
+   "Comunicación sanitario-paciente"
+  ],
+  "txt": [
+   "(branches[0].leaves[2]);\n  const [selectedBranch, setSelectedBranch] = useState",
+   "(null);\n\n  const detailTitle = selected?.label ?? selectedBranch?.title ?? \"Toca un nodo\";\n  const detailText =\n    selected?.detail ??\n    selectedBranch?.intro ??\n    \"Toca cualquier nodo del mapa para leer su proposición completa.\";\n\n  return (",
+   "Mapa de conceptos · Ficha 12 de 30",
+   "1 min de lectura",
+   "se organiza en",
+   "se caracteriza por",
+   "se orienta a",
+   "lo que espera el paciente.",
+   "Elipse = idea central · Rectángulo = rama · Píldora = concepto",
+   "Toca un nodo",
+   "3 ramas",
+   "incluye"
+  ]
+ },
+ "Mapa_Concepto_Sis": {
+  "consts": {
+   "datos": [
+    "Demográficos",
+    "Socioeconómicos",
+    "Organización sociopolítica",
+    "Sistema sanitario",
+    "Comportamientos sociales",
+    "Calidad ambiental y factores de riesgo",
+    "Estado de salud"
+   ]
+  },
+  "h1": [
+   "Sistemas de información sanitarios SIS"
+  ],
+  "txt": [
+   "UF4 · Reclamaciones y calidad",
+   "Ficha 24 de 30 · 1 min de lectura",
+   "información sanitarios",
+   "SISTEMAS DE",
+   "INFORMACIÓN",
+   "SANITARIOS",
+   "· SIS ·",
+   "Definición",
+   "estructurado",
+   "de recursos",
+   "tecnológicos, humanos y normativos",
+   "para"
+  ]
+ },
+ "Mapa_Concepto_Sociedad_Estatus_Rol": {
+  "consts": {
+   "sentences": {
+    "sociedad": "Sociedad → personas que conviven bajo normas comunes.",
+    "tioi": "TIOI → Territorio · Identidad · Organización · Interacción.",
+    "estatus": "Estatus → la posición que se ocupa.",
+    "rol": "Rol → la conducta esperada por ese estatus."
+   },
+   "tioi": "ERR:MapPin is not defined"
+  },
+  "h1": [
+   "Sociedad, estatus y rol"
+  ],
+  "txt": [
+   "Ficha 14 de 30 · 1 min",
+   "Sociedad, estatus",
+   "Toca un nodo para seguir su rama",
+   "NODO CENTRAL",
+   "SOCIEDAD",
+   "Personas · pueblos · naciones que conviven bajo normas comunes",
+   "SE CARACTERIZA POR ↓",
+   "T I O I",
+   "4 rasgos · sin uno, no hay sociedad",
+   "✕ identidad FAMILIAR · NO está en la lista",
+   "DUMONT",
+   "Contrato"
+  ]
+ },
+ "Mapa_Ideas_Nino_Adolescente": {
+  "consts": {},
+  "h1": [
+   "Psicología del niño y del adolescente"
+  ],
+  "txt": [
+   "FICHA 4 DE 30",
+   "1 MIN DE LECTURA",
+   "Mapa de ideas · Para estudiar de un vistazo",
+   "3 · PSICOLOGÍA",
+   "y del adolescente",
+   "Dos edades, dos necesidades. A la izquierda, acompañar. A la derecha, respetar e implicar.",
+   "RAMA 01",
+   "Pediátrico",
+   "El niño necesita entender",
+   "y no sentirse solo.",
+   "Preescolar",
+   "No comprende causas. Expresa el malestar con"
+  ]
+ },
+ "Mapa_Ideas_Salud_V2": {
+  "consts": {
+   "branches": "ERR:Unexpected token '<'"
+  },
+  "h1": [
+   "Salud, enfermedad y cambios psicológicos"
+  ],
+  "txt": [
+   ",\n    vive: \"Depende de cuándo aparece, el grado de dependencia y los recursos de afrontamiento.\",\n    pautas: [\"Riesgos: depresión, aislamiento\"],\n    extra: (",
+   "Congénita",
+   "nacimiento",
+   "Adquirida",
+   "0–6 años",
+   "Sobrevenida",
+   "&gt;6 años",
+   "Vive ·",
+   "FICHA 3 DE 30",
+   "1 min de lectura",
+   "Salud · Enfermedad · Psicología",
+   "y cambios"
+  ]
+ },
+ "Mapa_Ideas_Trastornos_Comportamiento": {
+  "consts": {
+   "groups": "ERR:AlertTriangle is not defined"
+  },
+  "h1": [
+   "TRASTORNOS DEL COMPORTAMIENTO"
+  ],
+  "txt": [
+   "¿Qué lo define?",
+   "Incluye",
+   "Tipos",
+   "0 ? (",
+   "Ficha 6 de 30 · 1 min",
+   "5 · TRASTORNOS Y ALTERACIONES DEL COMPORTAMIENTO",
+   "TRASTORNOS",
+   "DEL COMPORTAMIENTO",
+   "Cada rama se lee igual:",
+   "¿QUÉ LO DEFINE?",
+   "¿QUÉ TIPOS INCLUYE?",
+   "5 RAMAS · 1 VISTAZO"
+  ]
+ },
+ "Mapa_Mental_Comunicacion": {
+  "consts": {
+   "axioms": [
+    {
+     "letter": "A",
+     "title": "No es posible no comunicar",
+     "detail": "Toda conducta transmite información, incluso el silencio.",
+     "color": "#FF5A4E"
+    },
+    {
+     "letter": "B",
+     "title": "Contenido y relación",
+     "detail": "El mensaje y cómo debe interpretarse; la relación entre emisor y receptor.",
+     "color": "#2B7FFF"
+    },
+    {
+     "letter": "C",
+     "title": "Secuencias comunicacionales",
+     "detail": "Quién lleva la iniciativa, el ritmo, el dominio o la sumisión.",
+     "color": "#FFB800"
+    },
+    {
+     "letter": "D",
+     "title": "Simétrica o complementaria",
+     "detail": "Entre iguales vs. con jerarquía (dominio–sumisión).",
+     "color": "#7A5CFF"
+    },
+    {
+     "letter": "E",
+     "title": "Verbal y no verbal",
+     "detail": "Palabras (digital) y gestos, posturas, expresiones (analógica).",
+     "color": "#0E9A8B"
+    },
+    {
+     "letter": "F",
+     "title": "Importa lo que entiende el receptor",
+     "detail": "El emisor debe ser claro y asegurarse de que se ha comprendido.",
+     "color": "#FF6FAE"
+    }
+   ],
+   "relations": "ERR:Repeat is not defined",
+   "distances": [
+    {
+     "name": "Íntima",
+     "range": "0–45 cm",
+     "w": "12%",
+     "color": "#FF5A4E"
+    },
+    {
+     "name": "Personal",
+     "range": "45 cm–1,20 m",
+     "w": "28%",
+     "color": "#FFB800"
+    },
+    {
+     "name": "Social",
+     "range": "1,20–3,50 m",
+     "w": "36%",
+     "color": "#2B7FFF"
+    },
+    {
+     "name": "Pública",
+     "range": "> 3,50 m",
+     "w": "24%",
+     "color": "#7A5CFF"
+    }
+   ]
+  },
+  "h1": [
+   "La comunicación"
+  ],
+  "txt": [
+   "active === branch;\n\n  return (",
+   "Ficha 9 de 30 · 1 min de lectura",
+   "comunicación",
+   "Mapa conceptual · lee las flechas",
+   "Toca una rama para enfocarla:",
+   "Las etiquetas amarillas sobre las líneas son las palabras de enlace: dicen",
+   "cómo",
+   "se conecta cada concepto con el siguiente.",
+   "CONCEPTO CENTRAL",
+   "LA COMUNICACIÓN",
+   "EMISOR",
+   "transmite"
+  ]
+ },
+ "Mapa_Mental_Relacion_Ayuda": {
+  "consts": {
+   "funciones": "ERR:MessageCircleHeart is not defined",
+   "habilidades": "ERR:Ear is not defined",
+   "filters": [
+    {
+     "id": "todas",
+     "label": "Todo el mapa",
+     "color": "#1E2A26"
+    },
+    {
+     "id": "definicion",
+     "label": "Definición",
+     "color": "#E58A00"
+    },
+    {
+     "id": "funcion",
+     "label": "Función",
+     "color": "#0E9A86"
+    },
+    {
+     "id": "habilidades",
+     "label": "Habilidades",
+     "color": "#7C5CD6"
+    },
+    {
+     "id": "examen",
+     "label": "Examen",
+     "color": "#E85D3F"
+    }
+   ]
+  },
+  "h1": [
+   "La relación de ayuda"
+  ],
+  "txt": [
+   "focus !== \"todas\" && focus !== id ? \"opacity-35 saturate-50 scale-[0.98]\" : \"opacity-100\";\n  return (",
+   "Ficha 7 de 30",
+   "1 min de lectura · Mapa mental",
+   "Lee por colores: centro → ramas → palabras clave",
+   "6. La relación de ayuda",
+   "La relación",
+   "de ayuda",
+   "Ayudar no es dar respuestas: es que la persona",
+   "se vea mejor",
+   "use lo que ya tiene",
+   "LA RELACIÓN",
+   "DE AYUDA"
+  ]
+ },
+ "Mapa_Personalidad": {
+  "consts": {},
+  "h1": [
+   "Personalidad"
+  ],
+  "txt": [
+   "PSICOLOGÍA · FICHA 2 DE 30",
+   "MAPA DE CONCEPTOS",
+   "1 MIN · DE UN VISTAZO",
+   "Personalidad",
+   "Sigue las ramas desde el centro ·",
+   "Pensar · Sentir · Actuar",
+   "ESTABLE ✦ FLEXIBLE",
+   "SE COMPONE DE",
+   "SE EXPLICA CON",
+   "SE DESARROLLA EN",
+   "CAE EN EXAMEN",
+   "NODO CENTRAL"
+  ]
+ }
+}

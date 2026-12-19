@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --paper:#FFF7EA;
+  --surface:#FFFFFF;
+  --ink:#18262B;
+  --muted:#66757A;
+  --line:#18262B;
+  --terracotta:#D95D39;
+  --teal:#14707A;
+  --mustard:#E8A81F;
+  --sage:#DDEAD9;
+  --blush:#FFE6D9;
+  --sky:#DCEFF0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Archivo",system-ui,sans-serif}
+.font-display{font-family:"Fraunces",Georgia,serif}

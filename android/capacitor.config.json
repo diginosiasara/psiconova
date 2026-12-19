@@ -1,0 +1,7 @@
+{
+  "appId": "com.psiconova.wiki",
+  "appName": "PSICONOVA",
+  "webDir": "www",
+  "backgroundColor": "#F6F4FB",
+  "server": { "androidScheme": "https" }
+}

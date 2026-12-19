@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg:#FFF6EC;
+  --surface:#FFFFFF;
+  --surface-2:#FFEBDD;
+  --ink:#211713;
+  --muted:#6B5A52;
+  --line:#211713;
+  --primary:#E8492F;
+  --primary-soft:#FFD9C7;
+  --teal:#0E8A7A;
+  --teal-soft:#CDEDE6;
+  --violet:#6A4CC3;
+  --violet-soft:#E4DCFF;
+  --amber:#E9A400;
+  --amber-soft:#FFF0B3;
+  --pink:#E93A6B;
+  --pink-soft:#FFD6E0;
+  --blue:#1B7FD1;
+  --blue-soft:#D4E9FF;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif}
+.font-display{font-family:"Fraunces",Georgia,serif}
+button{font-family:inherit}
+.no-scrollbar::-webkit-scrollbar{display:none}
+.no-scrollbar{scrollbar-width:none}

@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root{
+  --paper:#F6F1E7;
+  --surface:#FFFDF7;
+  --ink:#162422;
+  --muted:#66706C;
+  --teal:#0E6B5E;
+  --teal-soft:#DCEDE7;
+  --amber:#E8A020;
+  --amber-soft:#FFF0C8;
+  --coral:#E4573D;
+  --coral-soft:#FFE4DD;
+  --blue:#2B6CB0;
+  --blue-soft:#E0EEFB;
+  --line:#162422;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif}
+.font-display{font-family:"Fraunces",Georgia,serif}
+.link-pill{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.24rem .7rem;border:1.5px solid var(--ink);border-radius:999px;
+  background:var(--paper);font-size:.72rem;font-weight:700;letter-spacing:.02em;white-space:nowrap;
+}
+.v-line{width:2px;background:var(--ink);position:relative}
+.node{border:2px solid var(--ink);background:var(--surface);box-shadow:4px 4px 0 var(--ink)}
+.chip{border:1.5px solid var(--ink);background:#fff}

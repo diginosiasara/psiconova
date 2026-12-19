@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Archivo:wght@400;500;600;700;800&display=swap');
+
+:root{
+  --paper:#FFF8EC;
+  --surface:#FFFFFF;
+  --ink:#1A221E;
+  --muted:#6B736D;
+  --line:#1A221E;
+  --teal:#0E6B5A;
+  --teal-soft:#D8EEE6;
+  --amber:#FFB020;
+  --amber-soft:#FFEFC5;
+  --coral:#FF4D3D;
+  --coral-soft:#FFE3DF;
+  --blue:#2B6BF3;
+  --blue-soft:#DDE9FF;
+  --violet:#7C4DFF;
+  --violet-soft:#E9E2FF;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);font-family:'Archivo',system-ui,sans-serif}
+h1,h2,.display{font-family:'Fraunces',Georgia,serif}
+button{font-family:inherit}

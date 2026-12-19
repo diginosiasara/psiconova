@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root{
+  --paper:#FFF8E8;
+  --ink:#17171A;
+  --teal:#0E9A8B;
+  --coral:#FF5A4E;
+  --mustard:#FFB800;
+  --violet:#7A5CFF;
+  --blue:#2B7FFF;
+  --pink:#FF6FAE;
+  --green:#1F9D55;
+}
+*{box-sizing:border-box}
+html{scrollbar-color:#17171A #FFF8E8}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif}
+.font-display{font-family:"Fraunces",Georgia,serif}
+.word{overflow-wrap:anywhere}
